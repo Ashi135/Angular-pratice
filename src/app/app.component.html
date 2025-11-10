@@ -1,0 +1,21 @@
+<div style="text-align:center; margin-top:50px;">
+  <h1>Dyanamic counter app</h1>
+  <h2 [ngStyle]="{ color: count > 0 ? 'blue' : 'black' }">{{ count }}</h2>
+
+  <button class="increment" (click)="increment()">Increment</button>
+  <button
+    (click)="decrement()"
+    [ngClass]="{ 'disabled-btn': count === 0, 'active-btn': count > 0 }"
+    [disabled]="count === 0"
+  >
+    Decrement
+  </button>
+  <button class="reset" (click)="reset()">Reset</button>
+</div>
+
+<h1>{{ title }}</h1>
+<p>Current count :{{ ageCount }}</p>
+<img src="[imageUrl]" alt="description" />
+<div>
+  <button class="click" (click)="sayHello()">Click me</button>
+</div>
